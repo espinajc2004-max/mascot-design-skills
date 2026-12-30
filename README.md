@@ -86,7 +86,7 @@ Made by Claude Opus 5.6. Open a preview to see the icon on a phone, in a light a
 | <a href="examples/mascot-claude/icons/kalaro-1024.png"><img src="examples/mascot-claude/icons/kalaro.png" width="116" alt="The app icon of Kalaro" /></a> | <a href="examples/mascot-claude/icons/telebot-1024.png"><img src="examples/mascot-claude/icons/telebot.png" width="116" alt="The app icon of Telebot" /></a> | <a href="examples/mascot-claude/icons/halo-1024.png"><img src="examples/mascot-claude/icons/halo.png" width="116" alt="The app icon of Halo" /></a> |
 | <a href="examples/mascot-claude/icons/kalaro-16.png"><img src="examples/mascot-claude/icons/kalaro-16.png" width="16" alt="The favicon of Kalaro, 16 px" /></a> &nbsp; <a href="examples/mascot-claude/icons/kalaro-32.png"><img src="examples/mascot-claude/icons/kalaro-32.png" width="32" alt="The favicon of Kalaro, 32 px" /></a> &nbsp; <a href="examples/mascot-claude/icons/kalaro-48.png"><img src="examples/mascot-claude/icons/kalaro-48.png" width="48" alt="The favicon of Kalaro, 48 px" /></a> | <a href="examples/mascot-claude/icons/telebot-16.png"><img src="examples/mascot-claude/icons/telebot-16.png" width="16" alt="The favicon of Telebot, 16 px" /></a> &nbsp; <a href="examples/mascot-claude/icons/telebot-32.png"><img src="examples/mascot-claude/icons/telebot-32.png" width="32" alt="The favicon of Telebot, 32 px" /></a> &nbsp; <a href="examples/mascot-claude/icons/telebot-48.png"><img src="examples/mascot-claude/icons/telebot-48.png" width="48" alt="The favicon of Telebot, 48 px" /></a> | <a href="examples/mascot-claude/icons/halo-16.png"><img src="examples/mascot-claude/icons/halo-16.png" width="16" alt="The favicon of Halo, 16 px" /></a> &nbsp; <a href="examples/mascot-claude/icons/halo-32.png"><img src="examples/mascot-claude/icons/halo-32.png" width="32" alt="The favicon of Halo, 32 px" /></a> &nbsp; <a href="examples/mascot-claude/icons/halo-48.png"><img src="examples/mascot-claude/icons/halo-48.png" width="48" alt="The favicon of Halo, 48 px" /></a> |
 | <a href="examples/mascot-claude/icons/kalaro-preview.webp"><img src="examples/mascot-claude/icons/kalaro-preview.webp" width="260" alt="Kalaro on a phone, and in a light and a dark tab" /></a> | <a href="examples/mascot-claude/icons/telebot-preview.webp"><img src="examples/mascot-claude/icons/telebot-preview.webp" width="260" alt="Telebot on a phone, and in a light and a dark tab" /></a> | <a href="examples/mascot-claude/icons/halo-preview.webp"><img src="examples/mascot-claude/icons/halo-preview.webp" width="260" alt="Halo on a phone, and in a light and a dark tab" /></a> |
-| [PNG](examples/mascot-claude/icons/kalaro-1024.png) · [ICO](examples/mascot-claude/icons/kalaro.ico) · [ZIP](https://github.com/espinajc2004-max/mascot-skills/raw/main/examples/mascot-claude/icons/kalaro-icons.zip) | [PNG](examples/mascot-claude/icons/telebot-1024.png) · [ICO](examples/mascot-claude/icons/telebot.ico) · [ZIP](https://github.com/espinajc2004-max/mascot-skills/raw/main/examples/mascot-claude/icons/telebot-icons.zip) | [PNG](examples/mascot-claude/icons/halo-1024.png) · [ICO](examples/mascot-claude/icons/halo.ico) · [ZIP](https://github.com/espinajc2004-max/mascot-skills/raw/main/examples/mascot-claude/icons/halo-icons.zip) |
+| [PNG](examples/mascot-claude/icons/kalaro-1024.png) · [ICO](examples/mascot-claude/icons/kalaro.ico) · [ZIP](https://github.com/jzzydev/mascot-design-skills/raw/main/examples/mascot-claude/icons/kalaro-icons.zip) | [PNG](examples/mascot-claude/icons/telebot-1024.png) · [ICO](examples/mascot-claude/icons/telebot.ico) · [ZIP](https://github.com/jzzydev/mascot-design-skills/raw/main/examples/mascot-claude/icons/telebot-icons.zip) | [PNG](examples/mascot-claude/icons/halo-1024.png) · [ICO](examples/mascot-claude/icons/halo.ico) · [ZIP](https://github.com/jzzydev/mascot-design-skills/raw/main/examples/mascot-claude/icons/halo-icons.zip) |
 
 [Every size](examples/mascot-claude/icons) · [Make your own](skills/mascot-icons/SKILL.md)
 
@@ -136,7 +136,7 @@ Open a preview to see the mascot on a phone and in light and dark tabs. The smal
 | <a href="examples/mascot-gpt/icons/sindi-1024.png"><img src="examples/mascot-gpt/icons/sindi.png" width="116" alt="Sindi app icon" /></a> | <a href="examples/mascot-gpt/icons/buko-1024.png"><img src="examples/mascot-gpt/icons/buko.png" width="116" alt="Buko app icon" /></a> | <a href="examples/mascot-gpt/icons/pip-1024.png"><img src="examples/mascot-gpt/icons/pip.png" width="116" alt="Pip app icon" /></a> |
 | <a href="examples/mascot-gpt/icons/sindi-16.png"><img src="examples/mascot-gpt/icons/sindi-16.png" width="16" alt="Sindi 16 px favicon" /></a> &nbsp; <a href="examples/mascot-gpt/icons/sindi-32.png"><img src="examples/mascot-gpt/icons/sindi-32.png" width="32" alt="Sindi 32 px favicon" /></a> &nbsp; <a href="examples/mascot-gpt/icons/sindi-48.png"><img src="examples/mascot-gpt/icons/sindi-48.png" width="48" alt="Sindi 48 px favicon" /></a> | <a href="examples/mascot-gpt/icons/buko-16.png"><img src="examples/mascot-gpt/icons/buko-16.png" width="16" alt="Buko 16 px favicon" /></a> &nbsp; <a href="examples/mascot-gpt/icons/buko-32.png"><img src="examples/mascot-gpt/icons/buko-32.png" width="32" alt="Buko 32 px favicon" /></a> &nbsp; <a href="examples/mascot-gpt/icons/buko-48.png"><img src="examples/mascot-gpt/icons/buko-48.png" width="48" alt="Buko 48 px favicon" /></a> | <a href="examples/mascot-gpt/icons/pip-16.png"><img src="examples/mascot-gpt/icons/pip-16.png" width="16" alt="Pip 16 px favicon" /></a> &nbsp; <a href="examples/mascot-gpt/icons/pip-32.png"><img src="examples/mascot-gpt/icons/pip-32.png" width="32" alt="Pip 32 px favicon" /></a> &nbsp; <a href="examples/mascot-gpt/icons/pip-48.png"><img src="examples/mascot-gpt/icons/pip-48.png" width="48" alt="Pip 48 px favicon" /></a> |
 | <a href="examples/mascot-gpt/icons/sindi-preview.png"><img src="examples/mascot-gpt/icons/sindi-preview.png" width="260" alt="Sindi on a phone and in light and dark browser tabs" /></a> | <a href="examples/mascot-gpt/icons/buko-preview.png"><img src="examples/mascot-gpt/icons/buko-preview.png" width="260" alt="Buko on a phone and in light and dark browser tabs" /></a> | <a href="examples/mascot-gpt/icons/pip-preview.png"><img src="examples/mascot-gpt/icons/pip-preview.png" width="260" alt="Pip on a phone and in light and dark browser tabs" /></a> |
-| [PNG](examples/mascot-gpt/icons/sindi-1024.png) · [ICO](examples/mascot-gpt/icons/sindi.ico) · [ZIP](https://github.com/espinajc2004-max/mascot-skills/raw/main/examples/mascot-gpt/icons/sindi-icons.zip) | [PNG](examples/mascot-gpt/icons/buko-1024.png) · [ICO](examples/mascot-gpt/icons/buko.ico) · [ZIP](https://github.com/espinajc2004-max/mascot-skills/raw/main/examples/mascot-gpt/icons/buko-icons.zip) | [PNG](examples/mascot-gpt/icons/pip-1024.png) · [ICO](examples/mascot-gpt/icons/pip.ico) · [ZIP](https://github.com/espinajc2004-max/mascot-skills/raw/main/examples/mascot-gpt/icons/pip-icons.zip) |
+| [PNG](examples/mascot-gpt/icons/sindi-1024.png) · [ICO](examples/mascot-gpt/icons/sindi.ico) · [ZIP](https://github.com/jzzydev/mascot-design-skills/raw/main/examples/mascot-gpt/icons/sindi-icons.zip) | [PNG](examples/mascot-gpt/icons/buko-1024.png) · [ICO](examples/mascot-gpt/icons/buko.ico) · [ZIP](https://github.com/jzzydev/mascot-design-skills/raw/main/examples/mascot-gpt/icons/buko-icons.zip) | [PNG](examples/mascot-gpt/icons/pip-1024.png) · [ICO](examples/mascot-gpt/icons/pip.ico) · [ZIP](https://github.com/jzzydev/mascot-design-skills/raw/main/examples/mascot-gpt/icons/pip-icons.zip) |
 
 [Browse the icon packs](examples/mascot-gpt/icons) · [Make your own](skills/mascot-icons/SKILL.md) · [Icon generator](skills/mascot-icons/scripts/icons.py)
 
@@ -260,7 +260,7 @@ It watches what you type, shuts its eyes at the password, and cheers when you ar
 One command works for nearly every app. It asks which skills you want and where to put them. It needs [Node.js](https://nodejs.org/) 22.20 or later.
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills
+npx skills add jzzydev/mascot-design-skills
 ```
 
 Or open yours:
@@ -272,7 +272,7 @@ Or open yours:
 Type these two in Claude Code:
 
 ```
-/plugin marketplace add espinajc2004-max/mascot-skills
+/plugin marketplace add jzzydev/mascot-design-skills
 ```
 
 ```
@@ -286,10 +286,10 @@ Type these two in Claude Code:
 <br />
 
 1. On the web or in the desktop app open [Customize, Plugins](https://claude.ai/customize/plugins).
-2. Choose **Add**, then **Add marketplace**, and paste `https://github.com/espinajc2004-max/mascot-skills`.
+2. Choose **Add**, then **Add marketplace**, and paste `https://github.com/jzzydev/mascot-design-skills`.
 3. Add **mascot-skills** from it. It then works in all your chats, also on your phone.
 
-Or download [mascot-skills.zip](https://github.com/espinajc2004-max/mascot-skills/raw/main/downloads/mascot-skills.zip) and choose **Add**, then **Upload plugin**.
+Or download [mascot-skills.zip](https://github.com/jzzydev/mascot-design-skills/raw/main/downloads/mascot-skills.zip) and choose **Add**, then **Upload plugin**.
 
 Code execution has to be on in your settings, and Blender has to be fetched. Where the app does not allow that, Claude still writes the recipe and you render it on your computer. [Help from Anthropic](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
@@ -300,7 +300,7 @@ Code execution has to be on in your settings, and Blender has to be fetched. Whe
 <br />
 
 ```bash
-codex plugin marketplace add espinajc2004-max/mascot-skills
+codex plugin marketplace add jzzydev/mascot-design-skills
 codex plugin add mascot-skills@mascot-skills
 ```
 
@@ -310,7 +310,7 @@ codex plugin add mascot-skills@mascot-skills
 <summary><picture><img src="docs/apps/chatgpt-icon.svg" width="26" align="absmiddle" alt="" /></picture>&nbsp; <b>ChatGPT</b>, on Business, Enterprise, Healthcare and Edu plans</summary>
 <br />
 
-1. Download [mascot-maker.zip](https://github.com/espinajc2004-max/mascot-skills/raw/main/downloads/mascot-maker.zip) first, then the others you want: [props](https://github.com/espinajc2004-max/mascot-skills/raw/main/downloads/mascot-props.zip), [icons](https://github.com/espinajc2004-max/mascot-skills/raw/main/downloads/mascot-icons.zip), [motion](https://github.com/espinajc2004-max/mascot-skills/raw/main/downloads/mascot-motion.zip), [ads](https://github.com/espinajc2004-max/mascot-skills/raw/main/downloads/mascot-ads.zip).
+1. Download [mascot-maker.zip](https://github.com/jzzydev/mascot-design-skills/raw/main/downloads/mascot-maker.zip) first, then the others you want: [props](https://github.com/jzzydev/mascot-design-skills/raw/main/downloads/mascot-props.zip), [icons](https://github.com/jzzydev/mascot-design-skills/raw/main/downloads/mascot-icons.zip), [motion](https://github.com/jzzydev/mascot-design-skills/raw/main/downloads/mascot-motion.zip), [ads](https://github.com/jzzydev/mascot-design-skills/raw/main/downloads/mascot-ads.zip).
 2. In ChatGPT open **Skills**, choose **Create**, then **Upload from your computer**, one file at a time.
 
 Where ChatGPT may not fetch Blender, it still writes the recipe and you render it on your computer. [Help from OpenAI](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
@@ -322,7 +322,7 @@ Where ChatGPT may not fetch Blender, it still writes the recipe and you render i
 <br />
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills --skill '*' -a cursor
+npx skills add jzzydev/mascot-design-skills --skill '*' -a cursor
 ```
 
 </details>
@@ -332,7 +332,7 @@ npx skills add espinajc2004-max/mascot-skills --skill '*' -a cursor
 <br />
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills --skill '*' -a gemini-cli
+npx skills add jzzydev/mascot-design-skills --skill '*' -a gemini-cli
 ```
 
 </details>
@@ -342,7 +342,7 @@ npx skills add espinajc2004-max/mascot-skills --skill '*' -a gemini-cli
 <br />
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills --skill '*' -a github-copilot
+npx skills add jzzydev/mascot-design-skills --skill '*' -a github-copilot
 ```
 
 </details>
@@ -352,7 +352,7 @@ npx skills add espinajc2004-max/mascot-skills --skill '*' -a github-copilot
 <br />
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills --skill '*' -a windsurf
+npx skills add jzzydev/mascot-design-skills --skill '*' -a windsurf
 ```
 
 </details>
@@ -362,7 +362,7 @@ npx skills add espinajc2004-max/mascot-skills --skill '*' -a windsurf
 <br />
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills --skill '*' -a opencode
+npx skills add jzzydev/mascot-design-skills --skill '*' -a opencode
 ```
 
 </details>
@@ -372,7 +372,7 @@ npx skills add espinajc2004-max/mascot-skills --skill '*' -a opencode
 <br />
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills --skill '*' -a cline
+npx skills add jzzydev/mascot-design-skills --skill '*' -a cline
 ```
 
 </details>
@@ -382,7 +382,7 @@ npx skills add espinajc2004-max/mascot-skills --skill '*' -a cline
 <br />
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills --skill '*' -a zed
+npx skills add jzzydev/mascot-design-skills --skill '*' -a zed
 ```
 
 </details>

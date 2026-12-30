@@ -23,7 +23,7 @@ They are made with the library of **mascot-maker**, which has to be installed to
 `../mascot-maker/scripts/doctor.py` from this folder. If it is not there:
 
 ```bash
-npx skills add espinajc2004-max/mascot-skills --skill mascot-maker
+npx skills add jzzydev/mascot-design-skills --skill mascot-maker
 ```
 
 `python ../mascot-maker/scripts/doctor.py` reports the render command. If Blender is missing, follow the setup in **mascot-maker**. Run the

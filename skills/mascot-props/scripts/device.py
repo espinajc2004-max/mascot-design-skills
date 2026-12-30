@@ -33,7 +33,7 @@ import time
 HERE = pathlib.Path(__file__).resolve().parent
 MAKER = next((p for p in (HERE.parents[1] / "mascot-maker/scripts", pathlib.Path.cwd() / "skills/mascot-maker/scripts") if (p / "mascot").is_dir()), None)
 if MAKER is None:
-    sys.exit("device.py needs the mascot-maker skill next to this one: npx skills add espinajc2004-max/mascot-skills --skill mascot-maker")
+    sys.exit("device.py needs the mascot-maker skill next to this one: npx skills add jzzydev/mascot-design-skills --skill mascot-maker")
 sys.path.insert(0, str(MAKER))
 try:
     import bpy

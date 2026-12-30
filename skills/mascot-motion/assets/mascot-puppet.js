@@ -1,4 +1,4 @@
-/*! mascot-puppet, MIT, https://github.com/espinajc2004-max/mascot-skills */
+/*! mascot-puppet, MIT, https://github.com/jzzydev/mascot-design-skills */
 /**
  * <mascot-puppet>: a rendered mascot that is alive on a page. No dependencies, works in any framework.
  *
